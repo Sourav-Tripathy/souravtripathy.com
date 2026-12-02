@@ -9822,5 +9822,126 @@
         "note": null
       }
     ]
+  },
+  {
+    "date": "23rd November",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://openai.com/index/perplexity-and-intelligence/",
+        "title": "Perplexity and Intelligence (openai.com)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "24th November",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://micjm.com/blog/lowering-perplexity-without-scaling/",
+        "title": "Lowering Perplexity Without Scaling (micjm.com)",
+        "note": null
+      },
+      {
+        "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+        "title": "LLM Agents Work for Their Parent Companies, Not for You (michaelharley.net)",
+        "note": null
+      },
+      {
+        "url": "https://www.katelynlesse.com/blog/new-problems-for-engineers-to-solve",
+        "title": "The New Set of Problems for Engineers to Solve (katelynlesse.com)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "25th November",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
+        "title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex (philippdubach.com)",
+        "note": null
+      },
+      {
+        "url": "https://anil.recoil.org/notes/software-too-complex-for-humans",
+        "title": "Was Software Just Always Too Complex for Humans? (anil.recoil.org)",
+        "note": null
+      },
+      {
+        "url": "https://pengowray.github.io/riemann-zeta-proof-visualizer/",
+        "title": "The Lean Proof of the Riemann Hypothesis: A Treemap (pengowray.github.io)",
+        "note": null
+      },
+      {
+        "url": "https://www.seangoedecke.com/when-in-doubt-flail-about/",
+        "title": "When in Doubt, Flail About (seangoedecke.com)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "26th November",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://www.friedgil.com/vpvnp",
+        "title": "What VP ≠ VNP Means (In 3 Minutes) (friedgil.com)",
+        "note": null
+      },
+      {
+        "url": "https://scottaaronson.blog/?p=10379",
+        "title": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT (scottaaronson.blog)",
+        "note": null
+      },
+      {
+        "url": "https://www.worksinprogress.news/p/the-trouble-with-serendipity",
+        "title": "The Trouble with Serendipity (worksinprogress.news)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "30th November",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://english.news.cn/20261128/8321436fbdbf402d8172cc08e4307280/c.html",
+        "title": "Acclaimed Mathematician Stresses Human Understanding of Math in AI Era (english.news.cn)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "1st December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://blog.coredump.cx/p/if-it-floats",
+        "title": "If It Floats (Coredump (Substack))",
+        "note": null
+      },
+      {
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "title": "If You Want Failover to Work, Use It Often (bencane.com)",
+        "note": null
+      },
+      {
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "title": "Post-Quantum Cryptography Is Still Safe (blog.cloudflare.com)",
+        "note": null
+      },
+      {
+        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+        "title": "How DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy (careersatdoordash.com)",
+        "note": null
+      },
+      {
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "title": "A Visual Guide to Agent Harnesses (newsletter.maartengrootendorst.com)",
+        "note": null
+      }
+    ]
   }
 ]
