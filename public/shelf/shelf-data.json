@@ -9943,5 +9943,95 @@
         "note": null
       }
     ]
+  },
+  {
+    "date": "3rd December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+        "title": "The Bitter Lesson Ate Your AI Factory (zmievsa.org)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "4th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://finshots.in/archive/whats-going-on-with-the-tvs-group/",
+        "title": "What's Going On With the TVS Group? (Finshots)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "5th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://finshots.in/archive/as-we-prepare-for-6g-has-5g-even-paid-off/",
+        "title": "As We Prepare for 6G, Has 5G Even Paid Off? (Finshots)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "6th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://finshots.in/archive/how-is-apple-winning-in-a-shrinking-smartphone-market/",
+        "title": "How Is Apple Winning in a Shrinking Smartphone Market? (Finshots)",
+        "note": null
+      },
+      {
+        "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+        "title": "Cryptography Rumors Are Getting More Specific (johndcook.com)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "8th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "title": "The Bitter Lesson for Agent Memory (hatchery.build)",
+        "note": null
+      },
+      {
+        "url": "https://testdino.com/blog/harness-overhead-benchmark",
+        "title": "Harness Overhead Benchmark: 11 Coding Agents Measured (testdino.com)",
+        "note": null
+      },
+      {
+        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "title": "They Are Vibecoding in the Field (fig.blue)",
+        "note": null
+      },
+      {
+        "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+        "title": "Chrome Prerendering Is Weird (tombennet.dev)",
+        "note": "Interesting bug"
+      },
+      {
+        "url": "https://finshots.in/archive/did-indian-companies-betray-the-government/",
+        "title": "Did Indian Companies Betray the Government? (Finshots)",
+        "note": null
+      },
+      {
+        "url": "https://finshots.in/archive/how-decathlon-beat-nike-and-adidas-at-their-own-game/",
+        "title": "How Decathlon Beat Nike and Adidas at Their Own Game (Finshots)",
+        "note": null
+      },
+      {
+        "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+        "title": "Beyond the Theorem Economy (Davidbessis (Substack))",
+        "note": null
+      }
+    ]
   }
 ]
