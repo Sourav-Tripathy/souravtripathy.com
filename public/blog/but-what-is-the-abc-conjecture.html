@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>But what is the abc conjecture? | Sourav Tripathy</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTM3ZjVmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE4IDhoMWE0IDQgMCAwIDEgMCA4aC0xIi8+PHBhdGggZD0iTTIgOGgxNnY5YTQgNCAwIDAgMS00IDRINmE0IDQgMCAwIDEtNC00Vjh6Ii8+PGxpbmUgeDE9IjYiIHkxPSIxIiB4Mj0iNiIgeTI9IjQiLz48bGluZSB4MT0iMTAiIHkxPSIxIiB4Mj0iMTAiIHkyPSI0Ii8+PGxpbmUgeDE9IjE0IiB5MT0iMSIgeDI9IjE0IiB5Mj0iNCIvPjwvc3ZnPg==">
+    <script>
+        (function () {
+            var theme = localStorage.getItem('theme');
+            if (theme) {
+                document.documentElement.setAttribute('data-theme', theme);
+            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <style>
+        /* Article specific styles */
+        .article-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 0;
+            line-height: 1.8; /* Increased line height for better readability */
+            font-size: 1.15rem;
+        }
+        .article-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 2rem 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Subtle shadow */
+        }
+        .article-content h1, .article-content h2, .article-content h3 {
+            margin-top: 2.5rem;
+            margin-bottom: 1.2rem;
+            color: var(--highlight);
+            line-height: 1.3;
+        }
+        .article-content a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(var(--accent-rgb), 0.3);
+            transition: border-color 0.2s;
+        }
+        .article-content a:hover {
+            border-bottom-color: var(--accent);
+            color: var(--highlight);
+        }
+        
+        /* Revised Header Styles for Aesthetics */
+        .article-header {
+            margin-bottom: 3.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+        }
+        .article-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--fg);
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+        .article-subtitle {
+            font-size: 1.4rem;
+            color: var(--dim);
+            line-height: 1.4;
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+        .article-meta {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.9rem;
+            color: var(--dim);
+            letter-spacing: 0.03em;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            opacity: 0.85;
+        }
+        .article-meta a {
+            color: var(--dim);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--dim);
+            transition: all 0.2s ease;
+            margin-left: auto; /* Push link to the right on larger screens */
+        }
+        .article-meta a:hover {
+            color: var(--highlight);
+            border-bottom-color: var(--highlight);
+        }
+        .meta-separator {
+            opacity: 0.4;
+            display: inline-block;
+            margin: 0 0.2rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 3rem;
+            color: var(--dim);
+            text-decoration: none;
+            font-family: var(--font-mono, monospace);
+            font-size: 0.9rem;
+            opacity: 0.7;
+            transition: opacity 0.2s;
+        }
+        .back-link:hover {
+            color: var(--highlight);
+            opacity: 1;
+        }
+        
+        .article-content pre {
+            background: var(--fg); /* Inverted for code blocks */
+            color: var(--bg);
+            padding: 1.5rem;
+            border-radius: 6px;
+            overflow-x: auto;
+            margin: 2rem 0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .article-content code {
+            font-family: var(--font-mono, monospace);
+            font-size: 0.9em;
+            background: rgba(128, 128, 128, 0.15);
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+        }
+        .article-content pre code {
+            background: none;
+            padding: 0;
+            color: inherit;
+        }
+        
+        @media (max-width: 600px) {
+            .article-title {
+                font-size: 2rem;
+            }
+            .article-subtitle {
+                font-size: 1.15rem;
+            }
+            .article-meta {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+            .article-meta a {
+                margin-left: 0; /* Reset margin on mobile */
+                margin-top: 0.5rem;
+            }
+             .meta-separator {
+                display: none; /* Hide separator on mobile when stacked */
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+</head>
+<body>
+    <div class="masthead">
+        <div class="masthead-inner">
+            <header class="site-header">
+                <h1 class="brand-name">Sourav Tripathy</h1>
+                <nav class="tabs">
+                    <a href="/" class="tab-btn">About</a>
+                    <a href="/blog/" class="tab-btn active">Blog</a>
+                    <a href="/projects/" class="tab-btn">Projects</a>
+                    <a href="/curations/" class="tab-btn">Curations</a>
+                    <a href="/shelf/" class="tab-btn">Shelf</a>
+                    <a href="/observatory/" class="tab-btn">Observatory</a>
+                    <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">
+                 <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </nav>
+            </header>
+        </div>
+    </div>
+
+    <div class="container">
+        <main>
+            <a href="/blog/" class="back-link">← Back to Blog</a>
+            
+            <article class="article-content">
+                <header class="article-header">
+                    <h1 class="article-title">But what is the abc conjecture?</h1>
+                    <p class="article-subtitle">Understanding what the conjecture says</p>
+                    <div class="article-meta">
+                        <span class="meta-item">December 22, 2026</span>
+                        <span class="meta-separator">/</span>
+                        <span class="meta-item">6 min read</span>
+                        <a href="https://siliconandsoul.substack.com/p/but-what-is-the-abc-conjecture" target="_blank">Read on Substack ↗</a>
+                    </div>
+                </header>
+                
+                <div class="article-body">
+                    <div class="captioned-image-container"><figure><a class="image-link image2 is-viewable-img" target="_blank" href="https://substackcdn.com/image/fetch/$s_!cEoj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png" data-component-name="Image2ToDOM" rel="noopener noreferrer"><div class="image2-inset"><picture><source type="image/webp" srcset="https://substackcdn.com/image/fetch/$s_!cEoj!,w_424,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png 424w, https://substackcdn.com/image/fetch/$s_!cEoj!,w_848,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png 848w, https://substackcdn.com/image/fetch/$s_!cEoj!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png 1272w, https://substackcdn.com/image/fetch/$s_!cEoj!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png 1456w" sizes="100vw"><img src="https://substackcdn.com/image/fetch/$s_!cEoj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png" width="1456" height="819" data-attrs="{&quot;src&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png&quot;,&quot;srcNoWatermark&quot;:null,&quot;fullscreen&quot;:null,&quot;imageSize&quot;:null,&quot;height&quot;:819,&quot;width&quot;:1456,&quot;resizeWidth&quot;:null,&quot;bytes&quot;:3824420,&quot;alt&quot;:&quot;an abstract image with a+b=c written on it.&quot;,&quot;title&quot;:null,&quot;type&quot;:&quot;image/png&quot;,&quot;href&quot;:null,&quot;belowTheFold&quot;:false,&quot;topImage&quot;:true,&quot;internalRedirect&quot;:&quot;https://siliconandsoul.substack.com/i/228719558?img=https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png&quot;,&quot;isProcessing&quot;:false,&quot;align&quot;:null,&quot;offset&quot;:false}" class="sizing-normal" alt="an abstract image with a+b=c written on it." title="an abstract image with a+b=c written on it." srcset="https://substackcdn.com/image/fetch/$s_!cEoj!,w_424,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png 424w, https://substackcdn.com/image/fetch/$s_!cEoj!,w_848,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png 848w, https://substackcdn.com/image/fetch/$s_!cEoj!,w_1272,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png 1272w, https://substackcdn.com/image/fetch/$s_!cEoj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3dd09b37-068e-4bca-acf8-72696dd084bb_1672x941.png 1456w" sizes="100vw" fetchpriority="high"></picture></div></a><figcaption class="image-caption">AI generated Image</figcaption></figure></div><p>Over the past few months, there have been many announcements of AI solving longstanding problems in mathematics. It&#x2019;s exciting, but also overwhelming when even the statements of most of these problems are alien to me. Before I can appreciate what it means to solve them, I want to understand what they&#x2019;re actually asking. <br><br>So I&#x2019;m starting this series to work through these problem statements and try to explain them.</p><p>First up is the abc conjecture. On December 7, <a href="https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge" target="_blank" rel="noopener noreferrer">Levent Alp&#xF6;ge</a> announced that he and a colleague had obtained results on it using Claude. On December 12, OpenAI released its own proposed <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" target="_blank" rel="noopener noreferrer">proof</a>. </p><p>But what does the conjecture actually say ? </p><p>If you open <a href="https://en.wikipedia.org/wiki/Abc_conjecture" target="_blank" rel="noopener noreferrer">Wikipedia</a>, the definition is <em><strong>&#x201C;</strong></em>The <em>abc conjecture</em> deals with the exceptions. Specifically, it states that:</p><blockquote class="quote-style"><p>For every real number &#x3B5;&gt;0, there exist only finitely many triples (<em>a</em>, <em>b</em>, <em>c</em>) of coprime positive integers with <em>a</em> + <em>b</em> = <em>c</em>, such that c&gt;rad&#x2061;(abc)^1+&#x3B5;.</p></blockquote><p><br>Now, to understand what the above statement is trying to say, we first need to understand what rad(abc) means.</p><p>&#x201C;Rad&#x201D; stands for <em>radical</em>. The radical of a positive whole number is the product of its distinct prime factors. In simple words, we find its prime factors and multiply each different prime only once.</p><p>For example, if we want to find rad(20), the prime factorization of 20 is:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;20=2&#xD7;2&#xD7;5.\n\n&quot;,&quot;id&quot;:&quot;MRHISIHTGQ&quot;}" data-component-name="LatexBlockToDOM"></div><p>The distinct primes here are 2 and 5, which makes its radical:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;  rad(20)=2&#xD7;5=10.&quot;,&quot;id&quot;:&quot;GFBYQOQVDB&quot;}" data-component-name="LatexBlockToDOM"></div><p>The repeated 2 is counted only once. Similarly,</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;                                            rad(72)=rad(2&#xB3;&#xD7;3&#xB2;)=2&#xD7;3=6.\n\n&quot;,&quot;id&quot;:&quot;ZRLXBSWURS&quot;}" data-component-name="LatexBlockToDOM"></div><p>When we write rad(abc), we mean the radical of the product a&#xD7; b&#xD7; c. We collect all the distinct primes appearing in these three numbers and multiply each one once. Let&#x2019;s call this result R.</p><p>Now that we have defined what a radical is, let&#x2019;s understand what the conjecture is trying to say.</p><p>First, the assumptions:</p><ol><li><p>a,b,c must be <strong>positive whole numbers</strong>: 1,2,3,&#x2026;.</p></li><li><p>a,b,c must be <strong>pairwise coprime</strong>. In simple words, no two of them can have a common prime factor.</p></li><li><p>They must satisfy the equation a+b=c.</p></li></ol><p>A number can still have repeated prime factors within itself. For example, 125=5&#xB3; is allowed. The condition is that its prime factor 5 cannot also appear in either of the other two numbers.</p><p>With these assumptions in place, let&#x2019;s take an example:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;3+125=128&quot;,&quot;id&quot;:&quot;AUZUACSATU&quot;}" data-component-name="LatexBlockToDOM"></div><p>Their prime factorization are:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;3=3, 125=5&#xB3;, 128=2&#x2077;&quot;,&quot;id&quot;:&quot;ECSRTYEKXN&quot;}" data-component-name="LatexBlockToDOM"></div><p>No two numbers share a prime factor, so this is a valid triple. Multiplying their distinct primes gives us:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;R=2&#xD7;3&#xD7;5=30&quot;,&quot;id&quot;:&quot;KIYETZWVCN&quot;}" data-component-name="LatexBlockToDOM"></div><p>Here, c = 128 is greater than R=30.</p><p>But this does not always happen. Take another example:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;5+8=13&quot;,&quot;id&quot;:&quot;YTBHDHPNEO&quot;}" data-component-name="LatexBlockToDOM"></div><p>Here,</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;R=2&#xD7;5&#xD7;13=130&quot;,&quot;id&quot;:&quot;QISFQHKRCV&quot;}" data-component-name="LatexBlockToDOM"></div><p>So in this case, c=13 is smaller than R=130.</p><p>We can therefore have valid triples where c&gt;R, and others where c&lt;R.</p><p>Now comes the important part: the conjecture does not simply compare c with R. It compares c with:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;R^{1+&#x3B5;}&quot;,&quot;id&quot;:&quot;WEELALSMMJ&quot;}" data-component-name="LatexBlockToDOM"></div><p><em><strong>What is this &#x3B5;?</strong></em></p><p>It is any positive real number that we choose and then <strong>keep fixed</strong>. It could be 0.1, 0.01, or 0.001. It can also be larger, the only requirement is that it must be greater than zero. Suppose we choose &#x3B5;=0.1. The comparison becomes:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;c&gt;R^{1.1}\n\n&quot;,&quot;id&quot;:&quot;GXHZBVHZPT&quot;}" data-component-name="LatexBlockToDOM"></div><p>The abc conjecture says that <strong>there are only finitely many valid triples (a,b,c) that satisfy this inequality</strong>.</p><p>For our earlier example, 3+125=128, we have:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;30^{1.1}&#x2248;42.15&quot;,&quot;id&quot;:&quot;PKVJZWSTKV&quot;}" data-component-name="LatexBlockToDOM"></div><p><br>Since 128 is greater than 42.15, this triple satisfies the inequality. It is one of the exceptions that the conjecture is talking about.Now suppose we choose &#x3B5;=0.01. The comparison becomes:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;c&gt;R^{1.01}\n\n&quot;,&quot;id&quot;:&quot;ZEUQZMZEBC&quot;}" data-component-name="LatexBlockToDOM"></div><p>The conjecture again says that only finitely many valid triples satisfy it. The same claim applies to every fixed positive value of &#x3B5;, however small.</p><p>One thing that initially confused me was whether we were fixing R as well. <strong>We are not.</strong>For each triple, we calculate its own R. In 3+125=128, it is 30. In 5+8=13, it is 130. And different triples can also happen to have the same R. What stays fixed is &#x3B5;. We then consider all valid triples, across all possible values of R.</p><p>Another question I had was: <em><strong>what about the other side? How many triples have c&lt;R?</strong></em></p><p><em><strong>There are infinitely many</strong></em>. To see this, take any odd prime p and write:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;a=2 , b=p, c=a+b \n\n&quot;,&quot;id&quot;:&quot;MSHWIAYXFY&quot;}" data-component-name="LatexBlockToDOM"></div><p>These three numbers are pairwise coprime. Their radical includes at least the primes 2 and p, so:</p><div class="latex-rendered" data-attrs="{&quot;persistentExpression&quot;:&quot;R&#x2265;2p&gt;p+2=c\n\n&quot;,&quot;id&quot;:&quot;KZYGOEGPEQ&quot;}" data-component-name="LatexBlockToDOM"></div><p>Since there are infinitely many odd primes, this gives us infinitely many valid triples with c&lt;R. These also satisfy c&lt;R^{1+&#x3B5;}, because raising R to a power greater than 1 makes it larger.</p><p>So the conjecture is specifically about the triples on the other side i.e. the ones where c manages to exceed R^{1+&#x3B5;}.</p><p>Also, &#x201C;finitely many&#x201D; does not tell us exactly how many exceptions there are or where the last one occurs. A computer could search up to a chosen limit and find examples, but that alone would not prove there are no more beyond that limit.</p><p>The statement in simple words can be written as:</p><blockquote class="quote-style"><p>Choose any positive value of &#x3B5; and keep it fixed. Look at all positive whole-number triples a+b=c where no two numbers share a prime factor. For each triple, multiply all its distinct prime factors to get R. The abc conjecture says that only finitely many of these triples will have c &gt; R^{1+&#x3B5;}.</p></blockquote><p>Knowing the assumptions and what the conjecture states, one might naturally wonder, if R is derived from a, b, and c themselves, what purpose does this comparison serve? The answer begins with an idea fundamental to number theory. You see, by raising just a few primes to sufficiently large powers, we can construct enormous numbers. But if we add an integer to such a number, can the resulting number also be constructed in a similarly simple manner? This question is worth exploring because it reveals a deeper relationship between the additive and multiplicative structures of integers, and the restrictions one may impose on the other.Understanding this relationship is particularly important because it helps us determine when equations involving sums and powers of integers admit solutions, and whether such solutions are finite or infinite in number.</p><p>Let&apos;s go back to 3+125=128. What makes this equation particularly interesting is that we can also write it as 3+5<sup>3</sup>=2<sup>7</sup>, Here we have two perfect powers separated by just 3. Now, can we keep finding larger and larger powers of 5 and 2 that differ by exactly 3? Questions like these are where the relationship between addition and multiplication becomes particularly interesting.</p><p>If you&#x2019;ve made it this far, I&#x2019;d love to hear your thoughts, particularly on its broader implications in mathematics and what makes this seemingly simple statement so profound.</p>
+                </div>
+            </article>
+        </main>
+
+        <hr class="blog-footer-divider">
+        <div class="blog-footer-license">
+            <div class="license-left">
+                <p class="author-name">Sourav Tripathy</p>
+                <p class="author-opinions">The opinions on this site are my own. They do not necessarily represent those of my employer.</p>
+            </div>
+            <div class="license-right">
+                <p>This work is licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International License</a>.</p>
+            </div>
+        </div>
+
+        <footer>
+            <div class="social-links" style="margin-bottom: 2rem;">
+              <a href="mailto:lipuntripathy74@gmail.com" target="_blank">Email</a>
+                <a href="https://x.com/EssenceThinker" target="_blank">X (Twitter)</a>
+                <a href="https://www.linkedin.com/in/sourav-tripathy-astrophile/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/Sourav-Tripathy" target="_blank">GitHub</a>
+                <a href="https://siliconandsoul.substack.com" target="_blank">Substack</a>
+                <a href="https://letterboxd.com/essenceX/" target="_blank">Letterboxd</a>
+                <a href="https://www.goodreads.com/user/show/82254166-sourav-tripathy" target="_blank">Goodreads</a>
+            </div>
+            © <span id="year"></span> Sourav Tripathy
+        </footer>
+    </div>
+    <script src="../script.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+        
+        // Render Substack LaTeX formulas
+        document.addEventListener("DOMContentLoaded", function() {
+            document.querySelectorAll('.latex-rendered').forEach(function(el) {
+                try {
+                    const rawAttrs = el.getAttribute('data-attrs');
+                    if (rawAttrs) {
+                        const attrs = JSON.parse(rawAttrs);
+                        const formula = attrs.persistentExpression;
+                        if (formula) {
+                            const isBlock = el.getAttribute('data-component-name') === 'LatexBlockToDOM';
+                            katex.render(formula, el, {
+                                displayMode: isBlock,
+                                throwOnError: false
+                            });
+                        }
+                    }
+                } catch (e) {
+                    console.error("Failed to render LaTeX:", e);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

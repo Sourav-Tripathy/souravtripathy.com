@@ -1,5 +1,17 @@
 const articles = [
     {
+        "date": "2026-12-22T12:57:13.000Z",
+        "title": "But what is the abc conjecture?",
+        "subtitle": "Understanding what the conjecture says",
+        "link": "./but-what-is-the-abc-conjecture.html",
+        "originalLink": "https://siliconandsoul.substack.com/p/but-what-is-the-abc-conjecture",
+        "platform": "Substack",
+        "readTime": "6 min read",
+        "tags": [
+            "Mathematics"
+        ]
+    },
+    {
         "date": "2026-08-05T05:04:53.000Z",
         "title": "What does Compute Bound and Memory Bound mean ?",
         "subtitle": "A simple basic analysis from first principles",
