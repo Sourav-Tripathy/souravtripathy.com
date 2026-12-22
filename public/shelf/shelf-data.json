@@ -10033,5 +10033,101 @@
         "note": null
       }
     ]
+  },
+  {
+    "date": "10th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html",
+        "title": "Digital Minimalism (vitalik.eth.limo)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "16th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://geohot.github.io/blog/jekyll/update/2026/12/15/technofeudalism.html",
+        "title": "Technofeudalism (geohot.github.io)",
+        "note": null
+      },
+      {
+        "url": "https://jonathannen.com/principles-of-loop-engineering/",
+        "title": "Principles of Loop Engineering (jonathannen.com)",
+        "note": null
+      },
+      {
+        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out (simonsfoundation.org)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "17th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+        "title": "2027 is prime year! (community.wolfram.com)",
+        "note": null
+      },
+      {
+        "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+        "title": "What Is Entropy? A Measure of Just How Little We Really Know. (quantamagazine.org)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "20th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://physicsgene.substack.com/p/why-nothing-can-reach-the-speed-of",
+        "title": "Why Nothing Can Reach the Speed of Light (Physicsgene (Substack))",
+        "note": null
+      },
+      {
+        "url": "https://karpathy.bearblog.dev/hacker-tube/",
+        "title": "HackerTube (karpathy.bearblog.dev)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "21st December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html",
+        "title": "It's Already Too Late (geohot.github.io)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "22nd December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "title": "Don't Pay Claude API Rates (lukasschwab.me)",
+        "note": null
+      },
+      {
+        "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+        "title": "AI and the Infinite Beach of Mathematics (terrytao.wordpress.com)",
+        "note": null
+      },
+      {
+        "url": "https://www.noahpinion.blog/p/bumbition",
+        "title": "Bumbition (Noahpinion)",
+        "note": null
+      }
+    ]
   }
 ]
