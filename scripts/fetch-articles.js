@@ -380,6 +380,10 @@ function generateHtml(title, subtitle, date, content, originalLink, readTime) {
                 <div class="article-body">
                     ${content}
                 </div>
+
+                <div class="substack-comment-cta">
+                    <a href="${originalLink.replace(/\/$/, '')}/comments" target="_blank" rel="noopener noreferrer" class="substack-comment-btn">Comment on Substack ↗</a>
+                </div>
             </article>
         </main>
 
