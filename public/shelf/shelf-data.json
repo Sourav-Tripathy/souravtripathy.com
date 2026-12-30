@@ -10129,5 +10129,115 @@
         "note": null
       }
     ]
+  },
+  {
+    "date": "23rd December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+        "title": "Bitter Lesson Still Upon Us (plicara.ai)",
+        "note": null
+      },
+      {
+        "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/",
+        "title": "Two Frontiers of Intelligence (snscratchpad.com)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "24th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "title": "Software Singularity (borischerny.com)",
+        "note": null
+      },
+      {
+        "url": "https://xahidex.com/blog/pgvector-in-production",
+        "title": "pgvector in Production (xahidex.com)",
+        "note": null
+      },
+      {
+        "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+        "title": "Ugly but Fast Dot Product (fedemagnani.github.io)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "25th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://sergeykuhne.com/blog/fighting-ai-brain-fry",
+        "title": "Fighting AI Brain Fry (sergeykuhne.com)",
+        "note": null
+      },
+      {
+        "url": "https://ftrain.com/aboard-the-web-is-more-than-enough",
+        "title": "Aboard the Web Is More Than Enough (ftrain.com)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "27th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://x.com/DeepSeekHarness/status/2116857257245987236",
+        "title": "DeepSeekHarness - Status 2116857257245987236 (X/Twitter)",
+        "note": null
+      },
+      {
+        "url": "https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html",
+        "title": "I'm Not Convinced the AI Bubble Exists (matteoraso.github.io)",
+        "note": null
+      },
+      {
+        "url": "https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html",
+        "title": "Writing as Thinking Tool (muratbuffalo.blogspot.com)",
+        "note": null
+      },
+      {
+        "url": "https://ivanleo.com/blog/value-maxxing",
+        "title": "Value Maxxing (ivanleo.com)",
+        "note": null
+      },
+      {
+        "url": "https://ivanleo.com/blog/write-stupid-evals",
+        "title": "Write Stupid Evals (ivanleo.com)",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "28th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+        "title": "AI 10x in 2027 (blog.eladgil.com)",
+        "note": null
+      },
+      {
+        "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+        "title": "AI Will Go Down as the Worst Invention by Humankind (ivanca.github.io)",
+        "note": null
+      },
+      {
+        "url": "https://autotranslucence.wordpress.com/2018/03/30/becoming-a-magician/",
+        "title": "Becoming a Magician (autotranslucence.wordpress.com)",
+        "note": null
+      },
+      {
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+        "title": "AI in 2050: Three Obsessions and a Utopia (royalsociety.org)",
+        "note": null
+      }
+    ]
   }
 ]
