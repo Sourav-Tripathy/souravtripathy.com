@@ -10239,5 +10239,32 @@
         "note": null
       }
     ]
+  },
+  {
+    "date": "30th December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://michaelnielsenupdates.substack.com/p/why-i-took-down-my-neural-networks",
+        "title": "Why I Took Down My Neural Networks (Michaelnielsenupdates (Substack))",
+        "note": null
+      }
+    ]
+  },
+  {
+    "date": "31st December",
+    "year": 2026,
+    "links": [
+      {
+        "url": "https://already-clean.goodfire.com/",
+        "title": "Already Clean (already-clean.goodfire.com)",
+        "note": null
+      },
+      {
+        "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+        "title": "The Usefulness of Useless Knowledge (ias.edu)",
+        "note": "great essay"
+      }
+    ]
   }
 ]
