@@ -1,10 +1,10 @@
 window.nowData = {
   reading: [
     {
-      title: "The Sense of an Ending",
-      titleLink: "https://www.goodreads.com/book/show/10746542-the-sense-of-an-ending",
-      author: "Julian Barnes",
-      authorLink: "https://en.wikipedia.org/wiki/Julian_Barnes",
+      title: "Tuesdays with Morrie",
+      titleLink: "https://www.goodreads.com/book/show/6900.Tuesdays_with_Morrie",
+      author: "Mitch Albom",
+      authorLink: "https://en.wikipedia.org/wiki/Mitch_Albom",
     }
   ],
   listening: [
